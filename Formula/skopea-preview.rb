@@ -2,28 +2,28 @@
 class SkopeaPreview < Formula
   desc "Terminal client (CLI and TUI) for the Skopea infrastructure dashboard, preview channel"
   homepage "https://skopea.io"
-  version "0.1.0-preview.10"
+  version "0.1.0-preview.11"
   license :cannot_represent
 
   on_macos do
     on_arm do
       url "https://github.com/KamorionLabs/skopea-cli/releases/download/v#{version}/skopea-darwin-arm64"
-      sha256 "9aa133a9fe3cbbb8e53c472e338d1ce4655f6c270196f2562612504eb2b032cc"
+      sha256 "9edf50de80a5e7f24d8251d4eb1cfe31e4aa63e482ccd8c2715e9df11e18c52f"
     end
     on_intel do
       url "https://github.com/KamorionLabs/skopea-cli/releases/download/v#{version}/skopea-darwin-x64"
-      sha256 "c263ef86f06f5bd42b439e7041d348baf0dfbb6f43ef65a914d696a4ea25c533"
+      sha256 "ddc55099b991f2e49d85e1d7651c53989da3b28970eb8e7a5472103f79e4a343"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/KamorionLabs/skopea-cli/releases/download/v#{version}/skopea-linux-arm64"
-      sha256 "b19a3fafc68f79bb35d10fb1c4bf5aac3296f90c93ea72b3133fddb2f13dfbc3"
+      sha256 "e7b2a1fea6946a554788da9769bccbfe6fa5f53c2b7ba4d39f687755ee7f65d1"
     end
     on_intel do
       url "https://github.com/KamorionLabs/skopea-cli/releases/download/v#{version}/skopea-linux-x64"
-      sha256 "0f2e7554f9f463ad534d35747f7ded89d9c9a481ce21ff3f96142550154a2617"
+      sha256 "f3030d48e5f3827e36338418feed59911c711e28178dcc46b7268b3a8ebe3ada"
     end
   end
 
